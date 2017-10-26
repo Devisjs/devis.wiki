@@ -1,4 +1,5 @@
-<img  src="https://avatars3.githubusercontent.com/u/21971184?v=4&amp;s=200" href="http://devisjs.surge.sh" width="250" />
+# Devis
+ <img  src="https://avatars3.githubusercontent.com/u/21971184?v=4&amp;s=200" href="http://devisjs.surge.sh" width="250" />
 
 >A microservices framework for Node.js
 
@@ -48,11 +49,15 @@ You will find in this documentation the principles of Devis framework and also, 
                 * [locally](#locally )
                 * [using network](#using-network )
                 * [Running a PM2 instance with Devis](#running-a-pm2-instance-with-devis )
-                * [Example : Build a microservice](#example--build-a-microservice )
+            * [Example : Build a microservice](#example--build-a-microservice )
         * [Use a microservice](#use-a-microservice )
             * [locally](#locally )
             * [Distant microservice](#distant-microservice )
+            * [Example : use a microservice](#example--use-a-microservice )
         * [Fetch for a microservice](#fetch-for-a-microservice )
+
+
+
 
 
 ## Introduction
@@ -570,7 +575,7 @@ Now you are connected to a microservice, locally or remotely, and you want to us
 act(pattern, arguments, callback);
 ```
 
-##### Example : using a microservice
+##### Example : use a microservice
 Now we will see an example of using a microservice. We will resume the example of the calculator in both cases, when the microservice is hosted locally or remotely.
 
 ###### locally 
@@ -770,4 +775,3 @@ Suppose you want to view or retrieve the functionality of a microservice, you wi
        //do something 
     });
    ```
-
