@@ -10,7 +10,7 @@
     * [devisPatter](#devispattern )
         * [C++ Addons](#c-addons )
         * [devisPattern](#devispattern )
-* [Transport independence using protocoles for connectivit](#transport-independence-using-protocoles-for-connectivity )
+* [Transport independence using protocoles for connectivity](#transport-independence-using-protocoles-for-connectivity )
     * [Message-oriented middlewar](#message-oriented-middleware )
     * [TCP](#tcp )
     * [HTTP](#http )
