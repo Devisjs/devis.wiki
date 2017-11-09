@@ -36,3 +36,4 @@
             * [Distant microservice](#distant-microservice )
             * [Example : use a microservice](#example--use-a-microservice )
         * [Fetch for a microservice](#fetch-for-a-microservice )
+        * [Use pluggings](#use-pluggings )
